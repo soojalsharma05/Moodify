@@ -1,0 +1,6 @@
+torch
+torchvision
+transformers
+Pillow
+requests
+gradio==6.10.0

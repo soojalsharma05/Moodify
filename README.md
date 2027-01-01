@@ -24,7 +24,7 @@ YouTube Data API search for that mood
 6 music videos
 ```
 
-I didn't train a model for this. [CLIP](https://huggingface.co/openai/clip-vit-base-patch32) already understands how images and text relate, so it can pick between moods it was never specifically trained on (zero-shot classification).
+I didn't train a model for this. [CLIP](https://huggingface.co/openai/clip-vit-base-patch32) already understands how images and text relate, so it can pick between moods it was never specifically trained on (zero-shot classification). Each mood is described in plain text, for example *"a soft peaceful calm quiet serene nature photo"*, so changing or adding a mood mostly means editing a few lines in `app.py`.
 
 **Moods:** happy, sad, angry, fearful, surprised, excited, peaceful, romantic, nostalgic, dreamy, hopeful, mysterious, intense, playful, awe, triumphant, horror, anticipation
 
@@ -72,7 +72,7 @@ Open the link printed in the terminal. The first run takes longer because the CL
 
 ## Limitations
 
-- Colour and lighting can sway the result a lot.
+- Colour and lighting can sway the result a lot. A happy moment shot at night may come out as "mysterious".
 - Some moods overlap, such as fearful and horror.
 - The scores only compare these 18 moods with each other. They aren't a measure of accuracy.
 - Each mood has one fixed search query, so similar photos get similar songs.
